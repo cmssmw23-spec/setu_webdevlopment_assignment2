@@ -4,11 +4,8 @@ title: Dashboard
 subTitle: Today
 data: overall_forecast
 ---
-
 <section class="dashboard-grid columns is-multiline is-centered is-vcentered">
-
     {% for location in overall_forecast %}
-
         {% if location.day == "Today" %}
             {% set locationTitle = location.locationTitle %}
             {% set weatherTypeImage = location.weatherTypeImage %}
@@ -17,10 +14,7 @@ data: overall_forecast
             {% set maxTemp = location.maxTemp %}
             {% set windDir = location.windDir %}
             {% set maxWind = location.maxWind %}
-
             {% include "location-card.njk" %}
         {% endif %}
-       
-    {% endfor %} 
-
+    {% endfor %}
 </section>

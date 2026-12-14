@@ -15,5 +15,4 @@ document.addEventListener("DOMContentLoaded", () => {
       menu.classList.toggle("is-active", isExpanded);
     });
   });
-
 });

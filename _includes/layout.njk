@@ -11,8 +11,7 @@
 </head>
 
 <body>
-  {% include "header.njk" %}
-  <main class="app-main">
+  {% include "header.njk" %}{{ "\n" }}  <main class="app-main">
     {{ content | safe }}
   </main>
 </body>

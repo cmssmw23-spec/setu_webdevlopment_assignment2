@@ -1,5 +1,4 @@
 <section class="columns is-desktop is-centered is-multiline">
-
     {% for location in overall_forecast %}
         {% if location.locationTitle == title %}
             {% if location.day == "Today" %}
@@ -10,9 +9,7 @@
                 {% set maxTemp = location.maxTemp %}
                 {% set windDir = location.windDir %}
                 {% set maxWind = location.maxWind %}
-
                 {% include "location-card.njk" %}
-
                 <div class="column is-4">
                     <section class="card has-text-centered">
                         <header class="card-header">
@@ -34,10 +31,8 @@
             {% endif %}
         {% endif %}
     {% endfor %}
-
     {% set locationTitle = title %}
     {% include "daily-forecast.njk" %}
-
 </section>
 
 {% set pageName = title %}
