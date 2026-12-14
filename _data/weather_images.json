@@ -1,0 +1,10 @@
+{
+  "overcast": "overcast_weather.png",
+  "showers": "heavyshowers_weather.png",
+  "windy": "heavywinds_weather.png",
+  "mixed": "unsettled_weather.png",
+  "snowing": "unsettled_weather.png",
+  "sunny": "sunny_weather.png",
+  "thunder": "thunderstorm_weather.png",
+  "raining": "lightrain_weather.png"
+}

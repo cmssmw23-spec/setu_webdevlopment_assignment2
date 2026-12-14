@@ -1,0 +1,257 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+  background: #f4f6f9;
+  color: #263238;
+}
+
+body {
+  margin: 0;
+}
+
+.app-header {
+  min-height: 116px;
+  margin: 0;
+  background: #fff;
+  color: #263238;
+  border-bottom: 1px solid #e5e9ef;
+}
+
+.app-header .column {
+  margin-bottom: 0;
+}
+
+.app-logo {
+  padding: 1.25rem 0 1.25rem 1.5rem;
+}
+
+.app-logo img {
+  display: block;
+  width: 210px;
+  max-width: 70%;
+  height: auto;
+}
+
+.app-heading {
+  line-height: 1.1;
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+
+.app-heading p {
+  margin: 0;
+}
+
+.app-header-actions {
+  display: flex;
+  justify-content: flex-end;
+  padding-right: 1.5rem;
+}
+
+.app-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.15rem 0.65rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.app-nav-burger {
+  display: none;
+}
+
+.app-nav a {
+  color: #363636;
+  padding: 0.35rem 0.25rem;
+  border-bottom: 2px solid transparent;
+}
+
+.app-nav a:hover,
+.app-nav a.is-active {
+  color: #263238;
+  border-bottom-color: #485fc7;
+}
+
+.app-main {
+  min-height: calc(100vh - 116px);
+  width: 100%;
+  padding: 1.5rem 0.75rem 3rem;
+  background: #f4f6f9;
+}
+
+.dashboard-grid {
+  width: min(58.333%, 980px);
+  margin: 0 auto;
+}
+
+.dashboard-card-column {
+  padding: 0.75rem;
+}
+
+.app-main > .columns,
+.app-main > section {
+  max-width: 1180px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.app-main .breadcrumb {
+  max-width: 1180px;
+  margin: 1.5rem auto 0;
+  color: #4a5560;
+}
+
+.breadcrumb-links {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.app-main .breadcrumb-links a,
+.app-main .breadcrumb-links span {
+  color: #4a5560;
+}
+
+.app-main .box,
+.app-main .card,
+.app-main .table {
+  border-radius: 6px;
+}
+
+.app-main .table {
+  background: #fff;
+  color: #263238;
+  box-shadow: 0 3px 12px rgba(31, 45, 61, 0.08);
+}
+
+.app-main .table th,
+.app-main .table td {
+  border-color: #e5e9ef;
+  color: #263238;
+}
+
+.app-main .card {
+  background: #fff;
+  color: #263238;
+  border: 1px solid #e5e9ef;
+  box-shadow: 0 3px 12px rgba(31, 45, 61, 0.08);
+}
+
+.app-main .card-header-title,
+.app-main .card-footer,
+.app-main .card-footer-item {
+  color: #263238;
+  border-color: #e5e9ef;
+}
+
+.forecast-section {
+  padding: 1rem 0.75rem;
+}
+
+.forecast-day-card {
+  height: 100%;
+  overflow: hidden;
+}
+
+.forecast-day-image img {
+  display: block;
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+}
+
+.forecast-day-card .card-content {
+  padding: 1rem;
+}
+
+.forecast-weather {
+  margin-bottom: 0.75rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.forecast-temperatures {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.forecast-temperature-value {
+  font-weight: 600;
+}
+
+.forecast-wind {
+  margin-top: 0.75rem;
+  color: #4a5560;
+  text-transform: capitalize;
+}
+
+@media screen and (max-width: 1023px) {
+  .dashboard-grid {
+    width: 80%;
+  }
+
+  .app-header-actions {
+    padding-right: 0.75rem;
+  }
+
+  .app-nav {
+    gap: 0.1rem 0.4rem;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .app-header {
+    min-height: auto;
+  }
+
+  .app-logo {
+    text-align: center;
+    padding: 1rem 0 0.25rem;
+  }
+
+  .app-logo img {
+    margin: 0 auto;
+  }
+
+  .app-heading {
+    padding: 0.75rem 1rem 0.5rem;
+  }
+
+  .app-header-actions {
+    justify-content: center;
+    flex-direction: column;
+    padding: 0 0.5rem 0.75rem;
+  }
+
+  .app-nav-burger {
+    display: block;
+  }
+
+  .app-nav {
+    display: none;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .app-nav.is-active {
+    display: flex;
+  }
+
+  .app-main {
+    min-height: calc(100vh - 210px);
+  }
+
+  .dashboard-grid {
+    width: 100%;
+  }
+
+  .dashboard-card-column {
+    width: 50%;
+  }
+}

@@ -1,0 +1,22 @@
+<div class="column is-3 dashboard-card-column">
+  <article class="card forecast-day-card">
+    <header class="card-header">
+      <p class="card-header-title is-centered">{{locationTitle}}</p>
+    </header>
+    {% set weatherKey = weatherDescription | lower %}
+    {% set weatherImage = weather_images[weatherKey] %}
+    <a class="card-image forecast-day-image" href="/cities/{{ locationTitle | lower | replace(' ', '-') }}/" aria-label="View {{locationTitle}} forecast">
+      <img src="/images/{{weatherImage}}" alt="{{weatherDescription}} weather">
+    </a>
+    <div class="card-content">
+      <p class="forecast-weather">{{weatherDescription}}</p>
+      <div class="forecast-temperatures">
+        <span>Low <span class="forecast-temperature-value">{{lowTemp}}&deg;C</span></span>
+        <span>High <span class="forecast-temperature-value">{{maxTemp}}&deg;C</span></span>
+      </div>
+      <p class="forecast-wind">Wind {{windDir}} | {{maxWind}} km/h</p>
+    </div>
+  </article>
+</div>
+
+

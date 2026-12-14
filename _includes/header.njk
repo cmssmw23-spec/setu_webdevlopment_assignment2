@@ -1,0 +1,24 @@
+<header class="app-header columns is-vcentered">
+  <div class="column is-one-third app-logo">
+    <a href="/" aria-label="Whether Weather dashboard">
+      <img src="/images/logo.png" alt="Whether Weather">
+    </a>
+  </div>
+  <div class="column is-one-third app-heading has-text-centered has-text-black has-text-weight-semibold">
+    <p id="page-heading" class="is-size-1">{{ title }}</p>
+    {% if subTitle %}
+    <p class="is-size-3">{{ subTitle }}</p>
+    {% endif %}
+  </div>
+  <div class="column app-header-actions">
+    <button class="navbar-burger app-nav-burger" type="button" data-target="app-nav" aria-label="Toggle navigation" aria-controls="app-nav" aria-expanded="false">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </button>
+    <nav id="app-nav" class="app-nav" aria-label="Main navigation">
+      <a href="/" {% if title == "Dashboard" %}class="is-active" aria-current="page"{% endif %}>Dashboard</a>
+      <a href="/cities/newbridge/" {% if subTitle == "City Focus" %}class="is-active" aria-current="page"{% endif %}>City Focus</a>
+    </nav>
+  </div>
+</header>

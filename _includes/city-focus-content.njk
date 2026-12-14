@@ -1,0 +1,44 @@
+<section class="columns is-desktop is-centered is-multiline">
+
+    {% for location in overall_forecast %}
+        {% if location.locationTitle == title %}
+            {% if location.day == "Today" %}
+                {% set locationTitle = title %}
+                {% set weatherTypeImage = location.weatherTypeImage %}
+                {% set weatherDescription = location.weatherDescription %}
+                {% set lowTemp = location.lowTemp %}
+                {% set maxTemp = location.maxTemp %}
+                {% set windDir = location.windDir %}
+                {% set maxWind = location.maxWind %}
+
+                {% include "location-card.njk" %}
+
+                <div class="column is-4">
+                    <section class="card has-text-centered">
+                        <header class="card-header">
+                            <p class="card-header-title is-size-4 is-centered">
+                                Current Forecast
+                            </p>
+                        </header>
+                        <div class="card-content">
+                            <p class="is-size-1">{{ location.currentTemp | default(location.lowTemp) }}&deg;C</p>
+                            <p class="is-size-5">{{ location.weatherDescription }}</p>
+                        </div>
+                        <footer class="card-footer">
+                            <p class="card-footer-item">
+                                <span>Wind {{ location.currentWind | default(location.maxWind) }} km/h</span>
+                            </p>
+                        </footer>
+                    </section>
+                </div>
+            {% endif %}
+        {% endif %}
+    {% endfor %}
+
+    {% set locationTitle = title %}
+    {% include "daily-forecast.njk" %}
+
+</section>
+
+{% set pageName = title %}
+{% include "footer-navigation.njk" %}
