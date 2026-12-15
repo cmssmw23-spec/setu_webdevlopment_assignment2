@@ -9,7 +9,7 @@
                 {% set maxTemp = location.maxTemp %}
                 {% set windDir = location.windDir %}
                 {% set maxWind = location.maxWind %}
-                {% include "location-card.njk" %}
+                {% include "location.njk" %}
                 <div class="column is-4">
                     <section class="card has-text-centered">
                         <header class="card-header">
@@ -32,7 +32,7 @@
         {% endif %}
     {% endfor %}
     {% set locationTitle = title %}
-    {% include "daily-forecast.njk" %}
+    {% include "daily_weather_forecast.njk" %}
 </section>
 
 {% set pageName = title %}

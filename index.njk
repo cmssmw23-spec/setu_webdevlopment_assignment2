@@ -14,7 +14,7 @@ data: overall_forecast
             {% set maxTemp = location.maxTemp %}
             {% set windDir = location.windDir %}
             {% set maxWind = location.maxWind %}
-            {% include "location-card.njk" %}
+            {% include "location.njk" %}
         {% endif %}
     {% endfor %}
 </section>
