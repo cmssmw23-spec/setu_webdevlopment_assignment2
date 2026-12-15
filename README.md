@@ -62,9 +62,6 @@ All weather forecast images used in the devlopment of this application was sourc
 The weather logo was sourced from the assignment specifications on https://tutors.dev/topic/setu-cert-comp-sci-2026-web-dev-1
 
 
-Usage of data from JSON files are based on information available on below site
-https://benmyers.dev/blog/eleventy-data-cascade/
-
 
 # License
 This project is open source and was developed to fulfill the course requirements of the HDip in Computer science program at SETU, Waterford.
