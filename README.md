@@ -63,6 +63,8 @@ The weather logo was sourced from the assignment specifications on https://tutor
 
 
 
+
+
 # License
 This project is open source and was developed to fulfill the course requirements of the HDip in Computer science program at SETU, Waterford.
 

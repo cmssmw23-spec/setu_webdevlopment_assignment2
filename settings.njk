@@ -11,8 +11,8 @@ title: User Settings
   { locationTitle: "Waterford", active: "false" }
 ] %}
 {% set settings = [
-  { settingTitle: "Celsius", active: "true" },
-  { settingTitle: "km/h", active: "true" }
+  { settingTitle: "Display temperature", active: "true" },
+  { settingTitle: "Display windspeed", active: "true" }
 ] %}
 <section class="columns is-desktop">
   <section class="column is-3 is-offset-2">
@@ -39,7 +39,7 @@ title: User Settings
 
   <section class="column is-3 is-offset-1">
     <div class="box">
-      <h2 class="title is-2">Other Settings</h2>
+      <h2 class="title is-2">Settings</h2>
       {% for setting in settings %}
       <div class="column is-flex is-justify-content-space-between">
         <div class="is-vcentered">
